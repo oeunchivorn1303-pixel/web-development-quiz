@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Studio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0 auto;
+            padding:30px 15px;
+            font-family:Arial,sans-serif;
+            background: #173674;
+            color: #000;
+        }
+        /*Main laptop screen */
+        .latop{
+            max-width: 900px;
+            magin: auto;
+            padding:20px;
+            background:#179388
+            border-radius: 35px 35px 15px 15px;
+            box-shadow:o 8px 15px #999;
+        }
+        /*Main webpage */
+        .website {
+            background: #e6f5f2;
+            border:25px solid #000;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        /*header*/
+        header {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            border: 2px solid #000;
+        text-align: center;
+    }
+    .logo {
+        border-right: 2px solid #000;
+        padding: 25px 10px;
+    }
+    .logo h2 {
+        margin: 10px 0 0;
+        font-size: 22px;
+    }
+    .header-content {
+        padding: 20px 10px;
+    }
+    .header-content h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+    }
+    .header-content p {
+        margin: 0;
+        font-size: 14px;
+    }
+    /* Navigation */
+    nav {
+        padding: 18px;
+        text-align: center;
+        border: 2px solid #000;
+    }
+    nav a {
+        color: #444;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #000;
+        text-decoration: underline;
+    }
+    /* Three-column layout */
+    .content {
+        display: grid;
+        grid-template-columns: 1fr 1.7fr 1fr;
+    }
+    aside {
+        padding: 25px 18px;
+        text-align: center;
+        border: 2px solid #000;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    aside h3 {
+        margin: 10px 0;
+    }
+    aside ul {
+        padding-left: 20px;
+        text-align: left;
+        line-height: 1.8;
+    }
+    /* Center content */
+    main {
+        border: 2px solid #000;
+    }
+    section {
+        padding: 20px;
+        text-align: center;
+        border-bottom: 2px solid #000;
+    }
+    section:last-child {
+        border-bottom: none;
+    }
+    section h2 {
+        margin: 8px 0;
+        font-size: 24px;
+    }
+    section p {
+        line-height: 1.6;
+    }
+    /* Footer */
+    footer {
+        display: grid;
+        grid-template-columns: 1fr 1.7fr 1fr;
+        text-align: center;
+        border: 2px solid #000;
+    }
+    footer div {
+        padding: 20px 10px;
+        border-right: 2px solid #000;
+    }
+    footer div:last-child {
+        border-right: none;
+    }
+    /* Laptop base */
+    .laptop-base {
+        width: 85%;
+        height: 18px;
+        margin: 0 auto;
+        background: linear-gradient(#aaa, #ddd, #999);
+        border-radius: 0 0 50% 50%;
+    }
+    /* Mobile screen */
+    @media (max-width: 600px) {
+        body {
+            padding: 15px 5px;
+        }
+        .laptop {
+            padding: 8px;
+            border-radius: 15px;
+        }
+        header {
+            grid-template-columns: 1fr;
+        }
+        .logo {
+            border-right: none;
+            border-bottom: 2px solid #000;
+        }
+        .content {
+            grid-template-columns: 1fr;
+        }
+        aside {
+            min-height: 150px;
+        }
+        footer {
+            grid-template-columns: 1fr;
+        }
+        footer div {
+            border-right: none;
+            border-bottom: 2px solid #000;
+        }
+        .header-content h1 {
+            font-size: 23px;
+        }
+    }
+</style>
+<div class="laptop">
+    <div class="website">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <small>&lt;header&gt;</small>
+                <h2>WDS</h2>
+            </div>
+            <div class="header-content">
+                <h1>Web Design Studio</h1>
+                <p>A simple home page built with semantic HTML5 tags</p>
+            </div>
+        </header>
+        <!-- Navigation -->
+        <nav><small>&lt;nav&gt;</small>
+            <br><br>
+            <a href="#home">Home</a>
+            <a href="#structure">Structure</a>
+            <a href="#index">Index</a>
+        </nav>
+        <!-- Main content -->
+        <div class="content">
+            <!-- Left sidebar -->
+            <aside>
+                <small>&lt;aside&gt;</small>
+                <h3>Notes</h3>
+                <ul>
+                    <li>Header on top</li>
+                    <li>Side in the middle</li>
+                    <li>Aside on each side</li>
+                </ul>
+            </aside>
+            <!-- Center column -->
+            <main>
+                <section id="home">
+                    <small>&lt;section&gt;</small>
+                    <h2>Page Outline</h2>
+                    <p>
+                        The entire class is built with semantic
+                        HTML5 tags.
+                    </p>
+                </section>
+                <section id="structure">
+                    <small>&lt;section&gt;</small>
+                    <h2>Practice</h2>
+                    <p>
+                        1. Mark the header and the nav bar.<br>
+                        2. Build the middle and sections layout.<br>
+                        3. Place an aside on each side.
+                    </p>
+                </section>
+                <section id="index">
+                    <small>&lt;section&gt;</small>
+                    <h2>Check</h2>
+                    <p>
+                        The footer repeats the same three-column
+                        layout as the page body.
+                    </p>
+                </section>
+            </main>
+            <!-- Right sidebar -->
+            <aside>
+                <small>&lt;aside&gt;</small>
+                <h3>Open next</h3>
+                <ul>
+                    <li><a href="#structure">Structure</a></li>
+                    <li><a href="#index">Index</a></li>
+                    <li><a href="#home">Sample page</a></li>
+                </ul>
+            </aside>
+        </div>
+        <!-- Footer -->
+        <footer>
+            <div>
+                <small>&lt;footer&gt;</small>
+                <p>Studio</p>
+            </div>
+            <div>
+                <p>Web Design Studio</p>
+            </div>
+            <div>
+                <p>Semantic layout</p>
+            </div>
+        </footer>
+    </div>
+</div>
+<div class="laptop-base"></div>      

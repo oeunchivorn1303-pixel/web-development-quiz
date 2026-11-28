@@ -1,0 +1,21 @@
+/* Make all text black */
+{
+color: black !important;
+}
+/* Make all box borders black */
+header,
+.logo,
+nav,
+.content,
+aside,
+main,
+section,
+footer,
+footer div {
+border: 1px solid black !important;
+}
+/* Make the background white */
+body,
+.website {
+background-color: white;
+}
